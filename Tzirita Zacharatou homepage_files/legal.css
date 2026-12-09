@@ -1,6 +1,6 @@
-/* Legal links, consent banner and YouTube placeholders (see consent.js) */
+/* Legal links, legal pages and YouTube placeholders (see consent.js) */
 
-/* Impressum · Privacy · Cookie settings, in the sidebar footer */
+/* Impressum · Privacy, in the sidebar footer */
 .legal-links {
 	font-size: 12px;
 	line-height: 1.4;
@@ -15,57 +15,6 @@
 .legal-links a:hover,
 .legal-links a:focus {
 	text-decoration: underline;
-}
-
-/* Consent banner */
-#consent-banner {
-	position: fixed;
-	left: 50%;
-	bottom: 16px;
-	transform: translateX(-50%);
-	width: calc(100% - 32px);
-	max-width: 640px;
-	z-index: 10000;
-	background: #FBFCFC;
-	color: #333;
-	border: 1px solid #B4C0C5;
-	border-radius: 6px;
-	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
-	padding: 16px 18px;
-	font-family: 'Lato', Helvetica, Arial, sans-serif;
-	font-size: 14px;
-	line-height: 1.5;
-	text-align: left;
-}
-#consent-banner p {
-	margin: 0 0 12px;
-}
-#consent-banner a {
-	color: #2a7ae2;
-	text-decoration: underline;
-}
-#consent-banner .consent-buttons {
-	display: flex;
-	gap: 10px;
-	justify-content: flex-end;
-}
-/* Both buttons deliberately look the same: declining must be as easy as accepting. */
-#consent-banner button {
-	min-width: 110px;
-	padding: 7px 16px;
-	font-size: 14px;
-	font-family: inherit;
-	color: #FBFCFC;
-	background: #5D6D7E;
-	border: 1px solid #5D6D7E;
-	border-radius: 4px;
-	cursor: pointer;
-}
-#consent-banner button:hover,
-#consent-banner button:focus {
-	background: #34495E;
-	border-color: #34495E;
-	outline: none;
 }
 
 /* YouTube click-to-load placeholder */
