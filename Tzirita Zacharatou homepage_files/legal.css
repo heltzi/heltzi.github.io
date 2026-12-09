@@ -1,0 +1,173 @@
+/* Legal links, consent banner and YouTube placeholders (see consent.js) */
+
+/* Impressum · Privacy · Cookie settings, in the sidebar footer */
+.legal-links {
+	font-size: 12px;
+	line-height: 1.4;
+	padding: 6px 10px 0;
+	color: #FBFCFC;
+}
+.legal-links a,
+.legal-links a:hover,
+.legal-links a:focus {
+	color: #FBFCFC;
+}
+.legal-links a:hover,
+.legal-links a:focus {
+	text-decoration: underline;
+}
+
+/* Consent banner */
+#consent-banner {
+	position: fixed;
+	left: 50%;
+	bottom: 16px;
+	transform: translateX(-50%);
+	width: calc(100% - 32px);
+	max-width: 640px;
+	z-index: 10000;
+	background: #FBFCFC;
+	color: #333;
+	border: 1px solid #B4C0C5;
+	border-radius: 6px;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+	padding: 16px 18px;
+	font-family: 'Lato', Helvetica, Arial, sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+	text-align: left;
+}
+#consent-banner p {
+	margin: 0 0 12px;
+}
+#consent-banner a {
+	color: #2a7ae2;
+	text-decoration: underline;
+}
+#consent-banner .consent-buttons {
+	display: flex;
+	gap: 10px;
+	justify-content: flex-end;
+}
+/* Both buttons deliberately look the same: declining must be as easy as accepting. */
+#consent-banner button {
+	min-width: 110px;
+	padding: 7px 16px;
+	font-size: 14px;
+	font-family: inherit;
+	color: #FBFCFC;
+	background: #5D6D7E;
+	border: 1px solid #5D6D7E;
+	border-radius: 4px;
+	cursor: pointer;
+}
+#consent-banner button:hover,
+#consent-banner button:focus {
+	background: #34495E;
+	border-color: #34495E;
+	outline: none;
+}
+
+/* YouTube click-to-load placeholder */
+.yt-placeholder {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 560px;
+	aspect-ratio: 16 / 9;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	padding: 20px;
+	background: #2C3E50;
+	color: #FBFCFC;
+	text-align: center;
+	font-size: 14px;
+	line-height: 1.5;
+}
+.yt-placeholder p {
+	margin: 0;
+	max-width: 420px;
+	color: #FBFCFC;
+}
+.yt-placeholder button {
+	padding: 8px 18px;
+	font-size: 14px;
+	font-family: inherit;
+	color: #2C3E50;
+	background: #FBFCFC;
+	border: 0;
+	border-radius: 4px;
+	cursor: pointer;
+}
+.yt-placeholder a,
+.yt-placeholder a:hover {
+	color: #FBFCFC;
+	text-decoration: underline;
+	font-size: 13px;
+}
+.yt-placeholder.yt-loaded {
+	padding: 0;
+	display: block;
+}
+.yt-placeholder iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+/* Inside the existing 16:9 wrapper, fill it */
+.responsive-iframe .yt-placeholder {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	max-width: none;
+}
+
+/* Impressum and privacy policy pages */
+.legal-text {
+	max-width: 760px;
+	padding: 0 0 60px;
+	color: #555;
+	font-size: 16px;
+	line-height: 1.6;
+}
+.legal-text h2 {
+	margin: 0 0 4px;
+	color: #333;
+}
+.legal-text h3 {
+	margin: 28px 0 8px;
+	color: #333;
+	font-size: 20px;
+}
+.legal-text p,
+.legal-text ul {
+	margin: 0 0 12px;
+}
+.legal-text ul {
+	padding-left: 20px;
+}
+.legal-text li {
+	margin-bottom: 6px;
+}
+.legal-text .legal-basis {
+	font-size: 14px;
+	color: #888;
+	margin-bottom: 20px;
+}
+.legal-text code {
+	font-size: 13px;
+	color: #555;
+	background: #f0f0f0;
+	padding: 1px 4px;
+}
+
+/* Header image for the legal pages (same as the About page) */
+.legal .pageheader {
+	background-image: url(../img/home.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: 80% 35%;
+}
