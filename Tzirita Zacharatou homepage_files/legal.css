@@ -1,4 +1,4 @@
-/* Legal links, legal pages and YouTube placeholders (see consent.js) */
+/* Legal links, legal pages and video-link boxes on the archive pages */
 
 /* Impressum · Privacy, in the sidebar footer */
 .legal-links {
@@ -17,7 +17,7 @@
 	text-decoration: underline;
 }
 
-/* YouTube click-to-load placeholder */
+/* Video-link boxes on the archive pages */
 .yt-placeholder {
 	box-sizing: border-box;
 	width: 100%;

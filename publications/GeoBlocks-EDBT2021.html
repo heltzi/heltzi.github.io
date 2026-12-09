@@ -15,7 +15,7 @@
     <meta name="citation_author" content="Alfons Kemper">
     <meta name="citation_publication_date" content="2021">
     <meta name="citation_conference_title" content="EDBT '21: Proceedings of the International Conference on Extending Database Technology">
-    <meta name="citation_pdf_url" content="../publications/Winter_EDBT_2021_Preprint_Paper78.pdf">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/Winter_EDBT_2021_Preprint_Paper78.pdf">
 
     <style>
         body {
@@ -27,6 +27,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -38,7 +39,11 @@
     <h1>GeoBlocks: A Query-Cache Accelerated Data Structure for Spatial Aggregation over Polygons</h1>
     <p class="authors">Christian Winter, Andreas Kipf, Christoph Anneser, Eleni Tzirita Zacharatou, Thomas Neumann, Alfons Kemper</p>
     <p class="venue">EDBT '21: Proceedings of the International Conference on Extending Database Technology, 2021</p>
-    <p><a href="../publications/Winter_EDBT_2021_Preprint_Paper78.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>As individual traffic and public transport in cities are changing, city authorities need to analyze urban geospatial data to improve transportation and infrastructure. To that end, they highly rely on spatial aggregation queries that extract summarized information from point data (e.g., Uber rides) contained in a given polygonal region (e.g., a city neighborhood). To support such queries, current analysis tools either allow only predefined aggregates on predefined regions and are thus unsuitable for exploratory analyses, or access the raw data to compute aggregate results on-the-fly, which severely limits the interactivity. At the same time, existing pre-aggregation techniques are inadequate since they maintain aggregates over rectangular regions. As a result, when applied over arbitrary polygonal regions, they induce an approximation error that cannot be bounded. In this paper, we introduce GeoBlocks, a novel pre-aggregating data structure that supports spatial aggregation over arbitrary polygons. GeoBlocks closely approximate polygons using a set of fine-grained grid cells and, in contrast to prior work, allow to bound the approximation error by adjusting the cell size. Furthermore, GeoBlocks employ a trie-like cache that caches aggregate results of frequently queried regions, thereby dynamically adapting to the skew inherently present in query workloads and improving performance over time. In summary, GeoBlocks outperform on-the-fly aggregation by up to three orders of magnitude, achieving the sub-second query latencies required for interactive exploratory analytics.</p>
+
+    <p><a href="Winter_EDBT_2021_Preprint_Paper78.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

@@ -15,7 +15,7 @@
     <meta name="citation_author" content="Volker Markl">
     <meta name="citation_publication_date" content="2021">
     <meta name="citation_conference_title" content="CIDR '21: Proceedings of the International Conference on Innovative Data Systems Research">
-    <meta name="citation_pdf_url" content="../publications/TziritaZacharatou_Cidr2021_paper19.pdf">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/TziritaZacharatou_Cidr2021_paper19.pdf">
 
     <style>
         body {
@@ -27,6 +27,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -38,7 +39,11 @@
     <h1>The Case for Distance-Bounded Spatial Approximations</h1>
     <p class="authors">Eleni Tzirita Zacharatou, Andreas Kipf, Ibrahim Sabek, Varun Pandey, Harish Doraiswamy, Volker Markl</p>
     <p class="venue">CIDR '21: Proceedings of the International Conference on Innovative Data Systems Research, 2021</p>
-    <p><a href="../publications/TziritaZacharatou_Cidr2021_paper19.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>Spatial approximations have been traditionally used in spatial databases to accelerate the processing of complex geometric operations. However, approximations are typically only used in a first filtering step to determine a set of candidate spatial objects that may fulfill the query condition. To provide accurate results, the exact geometries of the candidate objects are tested against the query condition, which is typically an expensive operation. Nevertheless, many emerging applications (e.g., visualization tools) require interactive responses, while only needing approximate results. Besides, real-world geospatial data is inherently imprecise, which makes exact data processing unnecessary. Given the uncertainty associated with spatial data and the relaxed precision requirements of many applications, this vision paper advocates for approximate spatial data processing techniques that omit exact geometric tests and provide final answers solely on the basis of fine-grained approximations. Thanks to recent hardware advances, this vision can be realized today. Furthermore, our approximate techniques employ a distance-based error bound, i.e., a bound on the maximum spatial distance between false or missing and exact results which is crucial for meaningful analyses. This bound allows to control the precision of the approximation and trade accuracy for performance.</p>
+
+    <p><a href="TziritaZacharatou_Cidr2021_paper19.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

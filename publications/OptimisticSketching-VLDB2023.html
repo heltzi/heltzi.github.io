@@ -17,7 +17,7 @@
     <meta name="citation_issue" content="5">
     <meta name="citation_firstpage" content="1113">
     <meta name="citation_lastpage" content="1125">
-    <meta name="citation_pdf_url" content="https://www.vldb.org/pvldb/vol16/p1113-kiefer.pdf">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/Kiefer_VLDB_optimistic_sketching.pdf">
 
     <style>
         body {
@@ -29,6 +29,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -40,7 +41,11 @@
     <h1>Optimistic Data Parallelism for FPGA-Accelerated Sketching</h1>
     <p class="authors">Martin Kiefer, Ilias Poulakis, Eleni Tzirita Zacharatou, Volker Markl</p>
     <p class="venue">Proceedings of the VLDB Endowment (PVLDB), 2023</p>
-    <p><a href="https://www.vldb.org/pvldb/vol16/p1113-kiefer.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>Sketches are a popular approximation technique for large datasets and high-velocity data streams. While custom FPGA-based hardware has shown admirable throughput at sketching, the state-of-the-art exploits data parallelism by fully replicating resources and constructing independent summaries for every parallel input value. We consider this approach pessimistic, as it guarantees constant processing rates by provisioning resources for the worst case. We propose a novel optimistic sketching architecture for FPGAs that partitions a single sketch into multiple independent banks shared among all input values, thus significantly reducing resource consumption. However, skewed input data distributions can result in conflicting accesses to banks and impair the processing rate. To mitigate the effect of skew, we add mergers that exploit temporal locality by combining recent updates. Our evaluation shows that an optimistic architecture is feasible and reduces the utilization of critical FPGA resources proportionally to the number of parallel input values. We further show that FPGA accelerators provide up to 2.6× higher throughput than a recent CPU and GPU, while larger sketch sizes enabled by optimistic architectures improve accuracy by up to an order of magnitude in a realistic sketching application.</p>
+
+    <p><a href="Kiefer_VLDB_optimistic_sketching.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

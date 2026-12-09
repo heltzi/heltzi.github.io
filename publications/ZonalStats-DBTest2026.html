@@ -12,8 +12,8 @@
     <meta name="citation_author" content="Eleni Tzirita Zacharatou">
     <meta name="citation_publication_date" content="2026">
     <meta name="citation_conference_title" content="DBTest '26: Proceedings of the International Workshop on Testing Database Systems">
-    <meta name="citation_pdf_url" content="../publications/dbtest26-final3.pdf">
     <meta name="citation_abstract_html_url" content="https://doi.org/10.1145/3810991.3811631">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/dbtest26-final3.pdf">
 
     <style>
         body {
@@ -25,6 +25,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -36,7 +37,11 @@
     <h1>Benchmarking Spatial Operations over Heterogeneous Data: The Case of Zonal Statistics</h1>
     <p class="authors">Gereon Dusella, Haralampos Gavriilidis, Volker Markl, Eleni Tzirita Zacharatou</p>
     <p class="venue">DBTest '26: Proceedings of the International Workshop on Testing Database Systems, 2026</p>
-    <p><a href="../publications/dbtest26-final3.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>Zonal Statistics (ZS) is a fundamental operation in Earth Observation workflows. It aggregates raster pixel values within regions defined by vector geometries, such as computing average vegetation indices across farmland parcels. Unlike traditional database operations, which operate within a single data model, ZS requires joining two fundamentally different spatial data models: raster and vector. This data heterogeneity introduces unique benchmarking challenges that existing spatial benchmarks, which focus on one data model in isolation, do not address. In this paper, we present an experimental study of spatial operations over raster and vector data, using ZS as a representative case. Evaluating three architecturally diverse systems—PostGIS (relational), Beast (dataflow), and RasDaMan (array-based)—across 25 queries over 17 real-world datasets, we find that the interaction between data characteristics (geometry type, raster-to-vector size ratio, coordinate reference systems) and system internals causes performance differences of up to 22× between competitive systems, while parameter tuning alone can yield over 55× speedup within a single system.</p>
+
+    <p><a href="dbtest26-final3.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

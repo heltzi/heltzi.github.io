@@ -11,8 +11,8 @@
     <meta name="citation_author" content="Eleni Tzirita Zacharatou">
     <meta name="citation_publication_date" content="2024">
     <meta name="citation_conference_title" content="DBTest@SIGMOD '24: Proceedings of the International Workshop of Testing Database Systems">
-    <meta name="citation_pdf_url" content="../publications/dbtest24-final1-TziritaZacharatou.pdf">
     <meta name="citation_abstract_html_url" content="https://dl.acm.org/doi/10.1145/3662165.3662761">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/dbtest24-final1-TziritaZacharatou.pdf">
 
     <style>
         body {
@@ -24,6 +24,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -35,7 +36,11 @@
     <h1>Analysis of Geospatial Data Loading</h1>
     <p class="authors">Aske Wachs, Eleni Tzirita Zacharatou</p>
     <p class="venue">DBTest@SIGMOD '24: Proceedings of the International Workshop of Testing Database Systems, 2024</p>
-    <p><a href="../publications/dbtest24-final1-TziritaZacharatou.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>The rate at which applications gather geospatial data today has turned data loading into a critical component of data analysis pipelines. However, users are confronted with multiple file formats for storing geospatial data and an array of systems for processing it. To shed light on how the choice of file format and system affects performance, this paper explores the performance of loading geospatial data stored in diverse file formats using different libraries. It aims to study the impact of different file formats, compare loading throughput across spatial libraries, and examine the micro-architectural behavior of geospatial data loading. Our findings show that GeoParquet files provide the highest loading throughput across all benchmarked libraries. Furthermore, we note that the more spatial features per byte a file format can store, the higher the data loading throughput. Our micro-architectural analysis reveals high instructions per cycle (IPC) during spatial data loading for most libraries and formats. Additionally, our experiments show that instruction misses dominate L1 cache misses, except for GeoParquet files, where data misses take over.</p>
+
+    <p><a href="dbtest24-final1-TziritaZacharatou.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

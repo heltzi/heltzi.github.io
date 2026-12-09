@@ -14,7 +14,7 @@
     <meta name="citation_publication_date" content="2023">
     <meta name="citation_journal_title" content="Information Systems">
     <meta name="citation_volume" content="115">
-    <meta name="citation_pdf_url" content="../publications/gavriilidis_et_al.pdf">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/gavriilidis_et_al.pdf">
 
     <style>
         body {
@@ -26,6 +26,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -37,7 +38,11 @@
     <h1>SheetReader: Efficient Specialized Spreadsheet Parsing</h1>
     <p class="authors">Haralampos Gavriilidis, Felix Henze, Eleni Tzirita Zacharatou, Volker Markl</p>
     <p class="venue">Information Systems, 2023</p>
-    <p><a href="../publications/gavriilidis_et_al.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>Spreadsheets are widely used for data exploration. Since spreadsheet systems have limited capabilities, users often need to load spreadsheets to other data science environments to perform advanced analytics. However, current approaches for spreadsheet loading suffer from either high runtime or memory usage, which hinders data exploration on commodity systems. To make spreadsheet loading practical on commodity systems, we introduce a novel parser that minimizes memory usage by tightly coupling decompression and parsing. Furthermore, to reduce the runtime, we introduce optimized spreadsheet-specific parsing routines and employ parallelism. To evaluate our approach, we implement prototypes for loading Excel spreadsheets into R and Python environments. Our evaluation shows that our novel approach is up to 3× faster while consuming up to 40× less memory than state-of-the-art approaches.</p>
+
+    <p><a href="gavriilidis_et_al.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

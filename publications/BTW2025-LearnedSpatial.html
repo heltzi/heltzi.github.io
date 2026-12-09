@@ -17,7 +17,6 @@
     <meta name="citation_author" content="Alfons Kemper">
     <meta name="citation_publication_date" content="2025">
     <meta name="citation_conference_title" content="BTW '25: Fachtagung für Datenbanksysteme für Business, Technologie und Web">
-    <meta name="citation_pdf_url" content="https://dl.gi.de/bitstreams/b80f0e7b-ad51-46f6-b2c9-4ccfa9faaa99/download">
 
     <style>
         body {
@@ -29,6 +28,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -40,6 +40,10 @@
     <h1>Enhancing In-Memory Spatial Indexing with Learned Search</h1>
     <p class="authors">Varun Pandey, Alexander van Renen, Eleni Tzirita Zacharatou, Andreas Kipf, Ibrahim Sabek, Jialin Ding, Volker Markl, Alfons Kemper</p>
     <p class="venue">BTW '25: Fachtagung für Datenbanksysteme für Business, Technologie und Web, 2025</p>
+
+    <h2>Abstract</h2>
+    <p>Spatial data is generated daily from numerous sources such as GPS-enabled devices, consumer applications (e.g., Uber, Strava), and social media (e.g., location-tagged posts). This exponential growth in spatial data is driving the development of efficient spatial data processing systems. In this study, we enhance spatial indexing with a machine-learned search technique developed for single-dimensional sorted data. Specifically, we partition spatial data using six traditional spatial partitioning techniques and employ machine-learned search within each partition to support point, range, distance, and spatial join queries. By instance-optimizing each partitioning technique, we demonstrate that: (i) grid-based index structures outperform tree-based ones (from 1.23× to 2.27×), (ii) learning-enhanced spatial index structures are faster than their original counterparts (from 1.44× to 53.34×), (iii) machine-learned search within a partition is 11.79% - 39.51% faster than binary search when filtering on one dimension, (iv) the benefit of machine-learned search decreases in the presence of other compute-intensive operations (e.g. scan costs in higher selectivity queries, Haversine distance computation, and point-in-polygon tests), and (v) index lookup is the bottleneck for tree-based structures, which could be mitigated by linearizing the indexed partitions.</p>
+
     <p><a href="https://dl.gi.de/items/899c9546-0532-4032-8d39-1d924f63fac4">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>

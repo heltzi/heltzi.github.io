@@ -13,7 +13,7 @@
     <meta name="citation_author" content="Volker Markl">
     <meta name="citation_publication_date" content="2022">
     <meta name="citation_conference_title" content="SSDBM '22: Proceedings of the International Conference on Scientific and Statistical Database Management">
-    <meta name="citation_pdf_url" content="../publications/Updates_TEB_SSDBM_2022_Paper_Preprint.pdf">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/Updates_TEB_SSDBM_2022_Paper_Preprint.pdf">
 
     <style>
         body {
@@ -25,6 +25,7 @@
             line-height: 1.6;
         }
         h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
         .authors { color: #555; margin-bottom: 0.3em; }
         .venue { color: #777; font-style: italic; margin-bottom: 1em; }
         .back-link { margin-top: 2em; }
@@ -36,7 +37,11 @@
     <h1>In-Place Updates in Tree-Encoded Bitmaps</h1>
     <p class="authors">Marcellus Prama Saputra, Eleni Tzirita Zacharatou, Serafeim Papadias, Volker Markl</p>
     <p class="venue">SSDBM '22: Proceedings of the International Conference on Scientific and Statistical Database Management, 2022</p>
-    <p><a href="../publications/Updates_TEB_SSDBM_2022_Paper_Preprint.pdf">PDF</a></p>
+
+    <h2>Abstract</h2>
+    <p>The Tree-Encoded Bitmap (TEB) is a novel bitmap compression scheme that provides a high compression ratio and logarithmic read time. It uses a tree-based compression algorithm that maps runs in the bitmap to leaf nodes of a binary tree. Currently, TEBs perform updates using an auxiliary differential data structure. However, consulting an additional data structure at every read introduces both memory and read overheads. To mitigate the shortcomings of differential updates, we propose algorithms to update TEBs in place. To that end, we identified two types of updates that can occur in a TEB: run-forming and run-breaking updates. Run-forming updates correspond to leaf nodes at the lowest level of the binary tree. All other updates are run-breaking. Each type of update requires different handling. Through experimentation with synthetic data, we determined that in-place run-forming updates are 2-3× faster than differential updates, while run-breaking updates cannot be efficiently performed in place. As a result, we propose a hybrid solution that performs run-forming updates in place while storing run-breaking updates in a differential data structure. Our experiments using synthetic data show that our hybrid solution is faster than differential updates as long as run-forming updates occur in a given workload. For instance, when 7% of all updates are run forming, our hybrid solution is 15% faster than differential updates.</p>
+
+    <p><a href="Updates_TEB_SSDBM_2022_Paper_Preprint.pdf">PDF</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
 </body>

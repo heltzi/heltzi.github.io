@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Towards Resilient Data Management for the Internet of Moving Things - Eleni Tzirita Zacharatou</title>
+
+    <!-- Google Scholar meta tags -->
+    <meta name="citation_title" content="Towards Resilient Data Management for the Internet of Moving Things">
+    <meta name="citation_author" content="Elena Beatriz Ouro Paz">
+    <meta name="citation_author" content="Eleni Tzirita Zacharatou">
+    <meta name="citation_author" content="Volker Markl">
+    <meta name="citation_publication_date" content="2021">
+    <meta name="citation_conference_title" content="BTW '21: Fachtagung für Datenbanksysteme für Business, Technologie und Web">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/TziritaZacharatou_BTW2021_Paper_Preprint.pdf">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
+        .authors { color: #555; margin-bottom: 0.3em; }
+        .venue { color: #777; font-style: italic; margin-bottom: 1em; }
+        .back-link { margin-top: 2em; }
+        a { color: #2a7ae2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Towards Resilient Data Management for the Internet of Moving Things</h1>
+    <p class="authors">Elena Beatriz Ouro Paz, Eleni Tzirita Zacharatou, Volker Markl</p>
+    <p class="venue">BTW '21: Fachtagung für Datenbanksysteme für Business, Technologie und Web, 2021</p>
+
+    <h2>Abstract</h2>
+    <p>Mobile devices have become ubiquitous; smartphones, tablets and wearables are essential commodities for many people. The ubiquity of mobile devices combined with their ever increasing capabilities, open new possibilities for Internet-of-Things (IoT) applications where mobile devices act as both data generators as well as processing nodes. However, deploying a stream processing system (SPS) over mobile devices is particularly challenging as mobile devices change their position within the network very frequently and are notoriously prone to transient disconnections. To deal with faults arising from disconnections and mobility, existing fault tolerance strategies in SPS are either checkpointing-based or replication-based. Checkpointing-based strategies are too heavyweight for mobile devices, as they save and broadcast state periodically, even when there are no failures. On the other hand, replication-based strategies cannot provide fault tolerance at the level of the data source, as the data source itself cannot be always replicated. Finally, existing systems exclude mobile devices from data processing upon a disconnection even when the duration of the disconnection is very short, thus failing to exploit the computing capabilities of the offline devices. This paper proposes a buffering-based reactive fault tolerance strategy to handle transient disconnections of mobile devices that both generate and process data, even in cases where the devices move through the network during the disconnection. The main components of our strategy are: (a) a circular buffer that stores the data which are generated and processed locally during a device disconnection, (b) a query-aware buffer replacement policy, and (c) a query restart process that ensures the correct forwarding of the buffered data upon re-connection, taking into account the new network topology. We integrate our fault tolerance strategy with NebulaStream, a novel stream processing system specifically designed for the IoT. We evaluate our strategy using a custom benchmark based on real data, exhibiting reduction in data loss and query runtime compared to the baseline NebulaStream.</p>
+
+    <p><a href="TziritaZacharatou_BTW2021_Paper_Preprint.pdf">PDF</a></p>
+    <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
+    <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
+</body>
+</html>
