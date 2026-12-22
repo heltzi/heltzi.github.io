@@ -23,6 +23,7 @@
     <meta name="citation_conference_title" content="SIGSPATIAL '19: Proceedings of the International Conference on Advances in Geographic Information Systems">
     <meta name="citation_firstpage" content="139">
     <meta name="citation_lastpage" content="148">
+    <meta name="citation_doi" content="10.1145/3347146.3359077">
     <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/STITCH.pdf">
 
     <style>
@@ -52,7 +53,7 @@
     <p>Efficiently querying multiple spatial data sets is a growing challenge for scientists. Astronomers query data sets that contain different types of stars (e.g. dwarfs, giants, stragglers) while neuroscientists query different data sets that model different aspects of the brain in the same space (e.g. neurons, synapses, blood vessels). The results of each query determine the combination of data sets to be queried next. Not knowing a priori the queried data sets makes it hard to choose an efficient indexing strategy.</p>
     <p>In this paper, we show that indexing and querying the data sets separately incurs considerable overhead but so does using one index for all data sets. We therefore develop STITCH, a novel index structure for the scalable execution of spatial range queries on multiple data sets. Instead of indexing all data sets separately or indexing all of them together, the key insight we use in STITCH is to partition all data sets individually and to connect them to the same reference space. By doing so, STITCH only needs to query the reference space and follow the links to the data set partitions to retrieve the relevant data. With experiments we show that STITCH scales with the number of data sets and outperforms the state-of-the-art by a factor of up to 12.3.</p>
 
-    <p><a href="STITCH.pdf">PDF</a></p>
+    <p><a href="STITCH.pdf">PDF</a> &middot; <a href="https://doi.org/10.1145/3347146.3359077">DOI</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
     <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->

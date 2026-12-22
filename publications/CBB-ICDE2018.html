@@ -22,6 +22,7 @@
     <meta name="citation_conference_title" content="ICDE '18: Proceedings of the International Conference on Data Engineering">
     <meta name="citation_firstpage" content="425">
     <meta name="citation_lastpage" content="436">
+    <meta name="citation_doi" content="10.1109/icde.2018.00046">
     <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/ltree.pdf">
 
     <style>
@@ -51,7 +52,7 @@
     <p>The majority of spatial processing techniques rely heavily on approximating each group of spatial objects by their minimum bounding box (MBB). As each MBB is compact to store (requiring only two multi-dimensional points) and intersection tests between MBBs are cheap to execute, these approximations are used predominantly to perform the (initial) filtering step of spatial data processing. However, fitting (groups of) spatial objects into a rough box often results in a very poor approximation of the underlying data. The resulting MBBs contain a lot of "dead space"—fragments of bounded area that contain no actual objects—that can significantly reduce the filtering efficacy.</p>
     <p>This paper introduces the general concept of a <strong>clipped</strong> bounding box (CBB) that addresses the principal disadvantage of MBBs, their poor approximation of spatial objects. Essentially, a CBB "clips away" dead space from the corners of an MBB by storing only a few auxiliary points. On four popular R-tree implementations (a ubiquitous application of MBBs), we demonstrate how minor modifications to the query algorithm exploit auxiliary CBB points to avoid many unnecessary recursions into dead space. Extensive experiments show that clipped R-tree variants substantially reduce I/Os: e.g., by clipping the state-of-the-art revised R*-tree we can eliminate on average 19% of I/Os.</p>
 
-    <p><a href="ltree.pdf">PDF</a></p>
+    <p><a href="ltree.pdf">PDF</a> &middot; <a href="https://doi.org/10.1109/icde.2018.00046">DOI</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
     <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->

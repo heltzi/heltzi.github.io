@@ -20,6 +20,7 @@
     <meta name="citation_author" content="Anastasia Ailamaki">
     <meta name="citation_publication_date" content="2015">
     <meta name="citation_conference_title" content="SSDBM '15: Proceedings of the International Conference on Scientific and Statistical Database Management">
+    <meta name="citation_doi" content="10.1145/2791347.2791372">
     <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/a17-zacharatou.pdf">
 
     <style>
@@ -49,7 +50,7 @@
     <p>An increasing number of applications from finance, meteorology, science and others are producing time series as output. The analysis of the vast amount of time series is key to understand the phenomena studied, particularly in the simulation sciences, where the analysis of time series resulting from simulation allows scientists to refine the model simulated. Existing approaches to query time series typically keep a compact representation in main memory, use it to answer queries approximately and then access the exact time series data on disk to validate the result. The more precise the in-memory representation, the fewer disk accesses are needed to validate the result. With the massive sizes of today's datasets, however, current in-memory representations oftentimes no longer fit into main memory. To make them fit, their precision has to be reduced considerably resulting in substantial disk access which impedes query execution today and limits scalability for even bigger datasets in the future.</p>
     <p>In this paper we develop RUBIK, a novel approach to compressing and indexing time series. RUBIK exploits that time series in many applications and particularly in the simulation sciences are similar to each other. It compresses similar time series, i.e., observation values as well as time information, achieving better space efficiency and improved precision. RUBIK translates threshold queries into two dimensional spatial queries and efficiently executes them on the compressed time series by exploiting the pruning power of a tree structure to find the result, thereby outperforming the state-of-the-art by a factor of between 6 and 23. As our experiments further indicate, exploiting similarity within and between time series is crucial to make query execution scale and to ultimately decouple query execution time from the growth of the data (size and number of time series).</p>
 
-    <p><a href="a17-zacharatou.pdf">PDF</a></p>
+    <p><a href="a17-zacharatou.pdf">PDF</a> &middot; <a href="https://doi.org/10.1145/2791347.2791372">DOI</a></p>
     <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
     <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
     <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->
