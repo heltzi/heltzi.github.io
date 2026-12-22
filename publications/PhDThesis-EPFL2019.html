@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efficient Query Processing for Spatial and Temporal Data Exploration - Eleni Tzirita Zacharatou</title>
+    <meta name="description" content="This thesis introduces a novel family of spatial and temporal access methods and query operators that aim to bridge the gap between existing data management techniques and data exploration applications.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Eleni Tzirita Zacharatou">
+    <meta property="og:title" content="Efficient Query Processing for Spatial and Temporal Data Exploration - Eleni Tzirita Zacharatou">
+    <meta property="og:description" content="This thesis introduces a novel family of spatial and temporal access methods and query operators that aim to bridge the gap between existing data management techniques and data exploration applications.">
+    <meta property="og:url" content="https://heltzi.github.io/publications/PhDThesis-EPFL2019.html">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Google Scholar meta tags -->
+    <meta name="citation_title" content="Efficient Query Processing for Spatial and Temporal Data Exploration">
+    <meta name="citation_author" content="Eleni Tzirita Zacharatou">
+    <meta name="citation_publication_date" content="2019">
+    <meta name="citation_dissertation_institution" content="École Polytechnique Fédérale de Lausanne (EPFL)">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/EPFL_TH9637.pdf">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
+        .authors { color: #555; margin-bottom: 0.3em; }
+        .venue { color: #777; font-style: italic; margin-bottom: 1em; }
+        .back-link { margin-top: 2em; }
+        a { color: #2a7ae2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Efficient Query Processing for Spatial and Temporal Data Exploration</h1>
+    <p class="authors">Eleni Tzirita Zacharatou</p>
+    <p class="venue">PhD Dissertation, EPFL, Lausanne, Switzerland, 2019</p>
+
+    <h2>Abstract</h2>
+    <p>Core to many scientific and analytics applications are spatial data capturing the position or shape of objects in space, and time series recording the values of a process over time. Effective analysis of such data requires a shift from confirmatory pipelines to exploratory ones. However, there is a mismatch between the requirements of spatial and temporal data exploration and the capabilities of the data management solutions available today. First, traditional spatial query operators evaluate spatial relations with time-consuming geometric tests that oppose the interactivity expected from exploratory applications, creating an undue overhead. Second, spatial access methods are built on top of rough geometric object approximations that do not capture the complex structure and distribution of today's spatial data and are thus inefficient. Third, traditional indexes are typically built upfront before queries can be processed and over single data attributes, thus precluding interactive accesses to interesting data subsets that may be specified with constraints on multiple attributes. Finally, existing access methods scale poorly with increasingly granular spatial and temporal data originating from ever more precise data acquisition technologies and ever faster computing infrastructure.</p>
+    <p>This thesis introduces a novel family of spatial and temporal access methods and query operators that aim to bridge the gap between existing data management techniques and data exploration applications. We show that spatial query operators can be decomposed into primitive graphics operations that are efficiently executed by graphics hardware (GPU) and allow to trade accuracy for interactivity. Furthermore, we design access methods that adapt to data characteristics, data growth trends, and workload access patterns, thereby providing scalable performance for ad-hoc queries over increasing data amounts. Specifically, we introduce a spatial approximation that adapts to the structural properties and distribution of the data, and propose spatial and time series access methods that leverage similarities between data items and support filtering over multiple attributes. Finally, we present an approach that indexes data incrementally, using queries as hints for optimizing data access.</p>
+
+    <p><a href="EPFL_TH9637.pdf">PDF</a> &middot; <a href="https://infoscience.epfl.ch/record/268523">EPFL Infoscience</a></p>
+    <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
+    <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
+    <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->
+    <script data-goatcounter="https://heltzi.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

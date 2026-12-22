@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efficient Bundled Spatial Range Queries - Eleni Tzirita Zacharatou</title>
+    <meta name="description" content="We therefore develop STITCH, a novel index structure for the scalable execution of spatial range queries on multiple data sets.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Eleni Tzirita Zacharatou">
+    <meta property="og:title" content="Efficient Bundled Spatial Range Queries - Eleni Tzirita Zacharatou">
+    <meta property="og:description" content="We therefore develop STITCH, a novel index structure for the scalable execution of spatial range queries on multiple data sets.">
+    <meta property="og:url" content="https://heltzi.github.io/publications/STITCH-SIGSPATIAL2019.html">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Google Scholar meta tags -->
+    <meta name="citation_title" content="Efficient Bundled Spatial Range Queries">
+    <meta name="citation_author" content="Eleni Tzirita Zacharatou">
+    <meta name="citation_author" content="Darius Sidlauskas">
+    <meta name="citation_author" content="Farhan Tauheed">
+    <meta name="citation_author" content="Thomas Heinis">
+    <meta name="citation_author" content="Anastasia Ailamaki">
+    <meta name="citation_publication_date" content="2019">
+    <meta name="citation_conference_title" content="SIGSPATIAL '19: Proceedings of the International Conference on Advances in Geographic Information Systems">
+    <meta name="citation_firstpage" content="139">
+    <meta name="citation_lastpage" content="148">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/STITCH.pdf">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
+        .authors { color: #555; margin-bottom: 0.3em; }
+        .venue { color: #777; font-style: italic; margin-bottom: 1em; }
+        .back-link { margin-top: 2em; }
+        a { color: #2a7ae2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Efficient Bundled Spatial Range Queries</h1>
+    <p class="authors">Eleni Tzirita Zacharatou, Darius Sidlauskas, Farhan Tauheed, Thomas Heinis, Anastasia Ailamaki</p>
+    <p class="venue">SIGSPATIAL '19: Proceedings of the International Conference on Advances in Geographic Information Systems, 2019</p>
+
+    <h2>Abstract</h2>
+    <p>Efficiently querying multiple spatial data sets is a growing challenge for scientists. Astronomers query data sets that contain different types of stars (e.g. dwarfs, giants, stragglers) while neuroscientists query different data sets that model different aspects of the brain in the same space (e.g. neurons, synapses, blood vessels). The results of each query determine the combination of data sets to be queried next. Not knowing a priori the queried data sets makes it hard to choose an efficient indexing strategy.</p>
+    <p>In this paper, we show that indexing and querying the data sets separately incurs considerable overhead but so does using one index for all data sets. We therefore develop STITCH, a novel index structure for the scalable execution of spatial range queries on multiple data sets. Instead of indexing all data sets separately or indexing all of them together, the key insight we use in STITCH is to partition all data sets individually and to connect them to the same reference space. By doing so, STITCH only needs to query the reference space and follow the links to the data set partitions to retrieve the relevant data. With experiments we show that STITCH scales with the number of data sets and outperforms the state-of-the-art by a factor of up to 12.3.</p>
+
+    <p><a href="STITCH.pdf">PDF</a></p>
+    <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
+    <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
+    <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->
+    <script data-goatcounter="https://heltzi.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

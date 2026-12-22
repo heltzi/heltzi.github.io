@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptive Main-Memory Indexing for High-Performance Point-Polygon Joins - Eleni Tzirita Zacharatou</title>
+    <meta name="description" content="In this paper, we propose an adaptive polygon index that leverages true hit filtering to avoid expensive geometric computations in most cases.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Eleni Tzirita Zacharatou">
+    <meta property="og:title" content="Adaptive Main-Memory Indexing for High-Performance Point-Polygon Joins - Eleni Tzirita Zacharatou">
+    <meta property="og:description" content="In this paper, we propose an adaptive polygon index that leverages true hit filtering to avoid expensive geometric computations in most cases.">
+    <meta property="og:url" content="https://heltzi.github.io/publications/PointPolygonJoins-EDBT2020.html">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Google Scholar meta tags -->
+    <meta name="citation_title" content="Adaptive Main-Memory Indexing for High-Performance Point-Polygon Joins">
+    <meta name="citation_author" content="Andreas Kipf">
+    <meta name="citation_author" content="Harald Lang">
+    <meta name="citation_author" content="Varun Pandey">
+    <meta name="citation_author" content="Raul Alexandru Persa">
+    <meta name="citation_author" content="Christoph Anneser">
+    <meta name="citation_author" content="Eleni Tzirita Zacharatou">
+    <meta name="citation_author" content="Harish Doraiswamy">
+    <meta name="citation_author" content="Peter Boncz">
+    <meta name="citation_author" content="Thomas Neumann">
+    <meta name="citation_author" content="Alfons Kemper">
+    <meta name="citation_publication_date" content="2020">
+    <meta name="citation_conference_title" content="EDBT '20: Proceedings of the International Conference on Extending Database Technology">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/Kipf_EDBT_2020.pdf">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
+        .authors { color: #555; margin-bottom: 0.3em; }
+        .venue { color: #777; font-style: italic; margin-bottom: 1em; }
+        .back-link { margin-top: 2em; }
+        a { color: #2a7ae2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Adaptive Main-Memory Indexing for High-Performance Point-Polygon Joins</h1>
+    <p class="authors">Andreas Kipf, Harald Lang, Varun Pandey, Raul Alexandru Persa, Christoph Anneser, Eleni Tzirita Zacharatou, Harish Doraiswamy, Peter Boncz, Thomas Neumann, Alfons Kemper</p>
+    <p class="venue">EDBT '20: Proceedings of the International Conference on Extending Database Technology, 2020</p>
+
+    <h2>Abstract</h2>
+    <p>Connected mobility applications rely heavily on geospatial joins that associate point data, such as locations of Uber cars, to static polygonal regions, such as city neighborhoods. These joins typically involve expensive geometric computations, which makes it hard to provide an interactive user experience.</p>
+    <p>In this paper, we propose an adaptive polygon index that leverages true hit filtering to avoid expensive geometric computations in most cases. In particular, our approach closely approximates polygons by combining quadtrees with true hit filtering, and stores these approximations in a query-efficient radix tree. Based on this index, we introduce two geospatial join algorithms: an approximate one that guarantees a user-defined precision, and an exact one that adapts to the expected point distribution. In summary, our technique outperforms existing CPU-based joins by up to two orders of magnitude and is competitive with state-of-the-art GPU implementations.</p>
+
+    <p><a href="Kipf_EDBT_2020.pdf">PDF</a></p>
+    <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
+    <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
+    <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->
+    <script data-goatcounter="https://heltzi.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

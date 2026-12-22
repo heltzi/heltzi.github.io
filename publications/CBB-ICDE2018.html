@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improving Spatial Data Processing by Clipping Minimum Bounding Boxes - Eleni Tzirita Zacharatou</title>
+    <meta name="description" content="This paper introduces the general concept of a clipped bounding box (CBB) that addresses the principal disadvantage of MBBs, their poor approximation of spatial objects.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Eleni Tzirita Zacharatou">
+    <meta property="og:title" content="Improving Spatial Data Processing by Clipping Minimum Bounding Boxes - Eleni Tzirita Zacharatou">
+    <meta property="og:description" content="This paper introduces the general concept of a clipped bounding box (CBB) that addresses the principal disadvantage of MBBs, their poor approximation of spatial objects.">
+    <meta property="og:url" content="https://heltzi.github.io/publications/CBB-ICDE2018.html">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Google Scholar meta tags -->
+    <meta name="citation_title" content="Improving Spatial Data Processing by Clipping Minimum Bounding Boxes">
+    <meta name="citation_author" content="Darius Sidlauskas">
+    <meta name="citation_author" content="Sean Chester">
+    <meta name="citation_author" content="Eleni Tzirita Zacharatou">
+    <meta name="citation_author" content="Anastasia Ailamaki">
+    <meta name="citation_publication_date" content="2018">
+    <meta name="citation_conference_title" content="ICDE '18: Proceedings of the International Conference on Data Engineering">
+    <meta name="citation_firstpage" content="425">
+    <meta name="citation_lastpage" content="436">
+    <meta name="citation_pdf_url" content="https://heltzi.github.io/publications/ltree.pdf">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.5em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.1em; margin-top: 1.5em; }
+        .authors { color: #555; margin-bottom: 0.3em; }
+        .venue { color: #777; font-style: italic; margin-bottom: 1em; }
+        .back-link { margin-top: 2em; }
+        a { color: #2a7ae2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Improving Spatial Data Processing by Clipping Minimum Bounding Boxes</h1>
+    <p class="authors">Darius Sidlauskas, Sean Chester, Eleni Tzirita Zacharatou, Anastasia Ailamaki</p>
+    <p class="venue">ICDE '18: Proceedings of the International Conference on Data Engineering, 2018</p>
+
+    <h2>Abstract</h2>
+    <p>The majority of spatial processing techniques rely heavily on approximating each group of spatial objects by their minimum bounding box (MBB). As each MBB is compact to store (requiring only two multi-dimensional points) and intersection tests between MBBs are cheap to execute, these approximations are used predominantly to perform the (initial) filtering step of spatial data processing. However, fitting (groups of) spatial objects into a rough box often results in a very poor approximation of the underlying data. The resulting MBBs contain a lot of "dead space"—fragments of bounded area that contain no actual objects—that can significantly reduce the filtering efficacy.</p>
+    <p>This paper introduces the general concept of a <strong>clipped</strong> bounding box (CBB) that addresses the principal disadvantage of MBBs, their poor approximation of spatial objects. Essentially, a CBB "clips away" dead space from the corners of an MBB by storing only a few auxiliary points. On four popular R-tree implementations (a ubiquitous application of MBBs), we demonstrate how minor modifications to the query algorithm exploit auxiliary CBB points to avoid many unnecessary recursions into dead space. Extensive experiments show that clipped R-tree variants substantially reduce I/Os: e.g., by clipping the state-of-the-art revised R*-tree we can eliminate on average 19% of I/Os.</p>
+
+    <p><a href="ltree.pdf">PDF</a></p>
+    <p class="back-link"><a href="../publications.html">&larr; All publications</a></p>
+    <p style="font-size: 0.85em; color: #777;"><a href="../impressum.html">Impressum</a> &middot; <a href="../privacy.html">Privacy</a></p>
+    <!-- Visitor statistics without cookies (goatcounter.com), see privacy.html -->
+    <script data-goatcounter="https://heltzi.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
