@@ -106,6 +106,7 @@ h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6 {
 	height: 50px;
 	color: #fff;
 	display: none;
+	border: 0;
 	text-align: center;
 }
 
@@ -116,6 +117,20 @@ h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6 {
 
 /* layout
  **************************************************/
+/* The page slides to the right when the mobile menu opens. Without this,
+   phones widen the layout to fit it and size the sidebar taller than the
+   screen, so its last entries cannot be reached. */
+html {
+	height: 100%;
+	overflow: hidden;
+}
+
+body {
+	position: relative;
+	height: 100%;
+	overflow: hidden;
+}
+
 #sidebar{
 	position: fixed;
 	width:250px;
@@ -148,9 +163,13 @@ h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6 {
 	-webkit-overflow-scrolling: touch;
 }
 
+/* The footer sits at the bottom when there is room, and otherwise scrolls
+   with the menu instead of covering it. */
 #sidebar-inner{
   position: relative;
   min-height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 #main-nav {
@@ -329,9 +348,7 @@ ul#navigation li .fa {
 }
 
 #sidebar-footer{
-	position: absolute;
-	bottom: 0;
-	left: 0;
+	margin-top: auto;
 	width: 100%;
 	background: #B4C0C5;
 	border-top: 1px solid #1A1A1A;
@@ -1074,7 +1091,6 @@ ul.timeline li .data .text {
 
 	-webkit-box-shadow: 0px 3px 3px -3px #ccc;
 	box-shadow: 0px 3px 3px -3px #ccc;
-	cursor: pointer;
 }
 
 .pitems .pubtitle {
@@ -1108,7 +1124,28 @@ ul.timeline li .data .text {
 	font-size: 18px;
 }
 
-.pitems .pubmain .pubassets a:hover,.pitems .pubmain .pubassets a:focus,.pitems .pubmain .pubassets a.pubcollapse {
+/* Abstract button, same height as the icon links next to it */
+.pitems .pubmain .pubassets .pubcollapse {
+	float: right;
+	padding: 5px 15px;
+	border: 0;
+	font-size: 14px;
+	line-height: 25.7px;
+}
+
+.pitems .pubmain .pubassets .pubcollapse i {
+	margin-right: 5px;
+}
+
+/* Keep all icons and the Abstract button in one row on phones */
+@media (max-width: 480px) {
+	.pitems .pubmain .pubassets a,
+	.pitems .pubmain .pubassets .pubcollapse {
+		padding: 5px 7px;
+	}
+}
+
+.pitems .pubmain .pubassets a:hover,.pitems .pubmain .pubassets a:focus,.pitems .pubmain .pubassets .pubcollapse {
 	/*background: #03cc85;*/
 	color: #fff;
 }

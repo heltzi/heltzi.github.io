@@ -48,7 +48,6 @@
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/masonry.min.js.download"></script>
 
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/perfect-scrollbar-0.4.5.with-mousewheel.min.js.download"></script>
-        <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/jquery.nicescroll.min.js.download"></script>
 
 
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/magnific-popup.js.download"></script>
@@ -65,17 +64,17 @@
     <body>
 
         <div id="wrapper">
-            <a href="#sidebar" class="mobilemenu"><i class="fa fa-reorder"></i></a>
+            <button type="button" class="mobilemenu" aria-label="Navigation menu" aria-expanded="false" aria-controls="sidebar"><i class="fa fa-reorder" aria-hidden="true"></i></button>
 			
             <div id="sidebar">
-                <div id="sidebar-wrapper" tabindex="0" style="overflow-y: hidden; outline: none;">
+                <div id="sidebar-wrapper">
                     <div id="sidebar-inner">
                         <!-- Profile/logo section-->
                         <div id="profile" class="clearfix">
                             <div class="portrate hidden-xs"></div>
                             <div class="title">
                                 <h2 style="font-size: 24px;">Eleni Tzirita Zacharatou</h2>
-                                <h3 style="color:#FFFFFF;">Assistant Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank">  |  <i class="ai ai-cv" style="color:#FBFCFC"></i></a></h3> 
+                                <h3 style="color:#FFFFFF;">Assistant Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)">  |  <i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></h3> 
                                 <h3 style="color:#FFFFFF;">IT University of Copenhagen</h3> 
                             </div> 
 	
@@ -85,9 +84,9 @@
 											
 						<!-- Main navigation, second style -->
 						<ul id="primary-menu" class="menu">
-							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." aria-current="page" title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
 							<br>
-							<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="research.html" title=""><i class="fa fa-gears"></i><span>RESEARCH</span></a></li>
+							<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="research.html" aria-current="page" title=""><i class="fa fa-gears"></i><span>RESEARCH</span></a></li>
 							<br>
 							<li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="publications.html" title=""><i class="fa fa-book"></i><span>PUBLICATIONS</span></a></li>
 							<br>
@@ -106,13 +105,13 @@
                         <div id="sidebar-footer">
                             <div class="info-icons">
                                 <ul>
-                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-									<li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-									<li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
+                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+									<li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+									<li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                 </ul>
                             </div>
                             <div class="legal-links"><a href="impressum.html">Impressum</a> &middot; <a href="privacy.html">Privacy</a></div>	
@@ -122,7 +121,6 @@
                     </div>
 
                 </div>
-            <div id="ascrail2000" class="nicescroll-rails nicescroll-rails-vr" style="width: 6px; z-index: auto; cursor: default; position: absolute; top: 0px; left: 244px; height: 561px; touch-action: none; opacity: 0; display: block;"><div class="nicescroll-cursors" style="position: relative; top: 21px; float: right; width: 6px; height: 496px; background-color: rgb(170, 170, 170); border: none; background-clip: padding-box; border-radius: 0px; touch-action: none;"></div></div>
 			</div>
 
             <div id="main" style="display: block;">
@@ -143,15 +141,15 @@
 										<p style="margin-bottom: 0px; text-align: left;"> <a style="background-color:#FBFCFC;" href="mailto:eleni.tziritazacharatou@hpi.de">eleni.tziritazacharatou@hpi.de</a> </p>
 
 										<div class="info-icons-contact">
-                                                <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC;"></i></a></li>
-                                                <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="http://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-												<li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-												<li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
-												<li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank"><i class="fab fa-medium" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank"><i class="ai ai-cv" style="color:#FBFCFC"></i></a></li>
+                                                <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC;" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="http://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+												<li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+												<li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+												<li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank" aria-label="Medium"><i class="fab fa-medium" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)"><i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                         </div>
 
                                     </div>    

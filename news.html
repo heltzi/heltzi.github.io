@@ -40,7 +40,6 @@
     <script src="./Tzirita Zacharatou homepage_files/jquery.mixitup.min.js.download"></script>
     <script src="./Tzirita Zacharatou homepage_files/masonry.min.js.download"></script>
     <script src="./Tzirita Zacharatou homepage_files/perfect-scrollbar-0.4.5.with-mousewheel.min.js.download"></script>
-    <script src="./Tzirita Zacharatou homepage_files/jquery.nicescroll.min.js.download"></script>
     <script src="./Tzirita Zacharatou homepage_files/magnific-popup.js.download"></script>
     <script src="./Tzirita Zacharatou homepage_files/custom.js.download"></script>
 
@@ -50,11 +49,11 @@
 
   <body>
     <div id="wrapper">
-      <a href="#sidebar" class="mobilemenu"><i class="fa fa-reorder"></i></a>
+      <button type="button" class="mobilemenu" aria-label="Navigation menu" aria-expanded="false" aria-controls="sidebar"><i class="fa fa-reorder" aria-hidden="true"></i></button>
 
       <!-- Sidebar -->
       <div id="sidebar">
-        <div id="sidebar-wrapper" tabindex="0" style="overflow-y: hidden; outline: none;">
+        <div id="sidebar-wrapper">
           <div id="sidebar-inner">
 
             <!-- Profile section -->
@@ -64,7 +63,7 @@
                 <h2 style="font-size: 24px;">Eleni Tzirita Zacharatou</h2>
                 <h3 style="color: #FFFFFF;">
                   Associate Professor
-                  <a href="docs/TziritaZacharatou_CV.pdf" target="_blank"> | <i class="ai ai-cv" style="color: #FBFCFC;"></i></a>
+                  <a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)"> | <i class="ai ai-cv" style="color: #FBFCFC;" aria-hidden="true"></i></a>
                 </h3>
                 <h3 style="color: #FFFFFF;">Hasso Plattner Institute</h3>
               </div>
@@ -72,8 +71,8 @@
 
             <!-- Main navigation -->
             <ul id="primary-menu" class="menu">
-              <li class="menu-item current-menu-item current_page_item menu-item-home">
-                <a href="." aria-current="page"><i class="fa fa-home"></i><span>ABOUT</span></a>
+              <li class="menu-item menu-item-home">
+                <a href="."><i class="fa fa-home"></i><span>ABOUT</span></a>
               </li>
               <br>
               <!--
@@ -109,13 +108,13 @@
             <div id="sidebar-footer">
               <div class="info-icons">
                 <ul>
-                  <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color: #FBFCFC;"></i></a></li>
-                  <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color: #FBFCFC;"></i></a></li>
+                  <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
+                  <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color: #FBFCFC;" aria-hidden="true"></i></a></li>
                 </ul>
               </div>
               <div class="legal-links"><a href="impressum.html">Impressum</a> &middot; <a href="privacy.html">Privacy</a></div>
@@ -146,15 +145,15 @@
                       <a style="background-color: #FBFCFC;" href="mailto:eleni.tziritazacharatou@hpi.de">eleni.tziritazacharatou@hpi.de</a>
                     </p>
                     <div class="info-icons-contact">
-                      <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" style="color: white;"><i class="ai ai-dblp"></i></a></li>
-                      <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" style="color: white;"><i class="ai ai-google-scholar"></i></a></li>
-                      <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" style="color: white;"><i class="fab fa-linkedin"></i></a></li>
-                      <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" style="color: white;"><i class="ai ai-orcid"></i></a></li>
-                      <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" style="color: white;"><i class="ai ai-researchgate"></i></a></li>
-                      <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" style="color: white;"><i class="fab fa-youtube"></i></a></li>
-                      <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" style="color: white;"><i class="fa-brands fa-bluesky"></i></a></li>
-                      <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank" style="color: white;"><i class="fab fa-medium"></i></a></li>
-                      <!--<li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank"><i class="ai ai-cv" style="color: white;"></i></a></li>
+                      <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" style="color: white;" aria-label="DBLP"><i class="ai ai-dblp" aria-hidden="true"></i></a></li>
+                      <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" style="color: white;" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
+                      <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" style="color: white;" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+                      <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" style="color: white;" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>
+                      <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" style="color: white;" aria-label="ResearchGate"><i class="ai ai-researchgate" aria-hidden="true"></i></a></li>
+                      <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" style="color: white;" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a></li>
+                      <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" style="color: white;" aria-label="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a></li>
+                      <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank" style="color: white;" aria-label="Medium"><i class="fab fa-medium" aria-hidden="true"></i></a></li>
+                      <!--<li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)"><i class="ai ai-cv" style="color: white;" aria-hidden="true"></i></a></li>
                       <a href="https://hpi.de/en/research/research-groups/spatial-analytics-and-large-scale-data-processing/" target="_blank">
                         <img src="./img/hpi_logo_srgb_b.png" alt="HPI Logo" style="height: 20px;">-->
                     </div>
@@ -171,6 +170,7 @@
             <div class="section-container">
               <div class="row">
                 <div class="col-md-12">
+                  <p><a href=".">&larr; Back to About</a></p>
                   <div class="title text-center" id="news">
                     <h3>News</h3>
                   </div>
@@ -222,7 +222,7 @@
                     <dt>[07.2026]</dt>
                     <dd>
                         Heading to <a href="https://acmsigmod.gr/hdms/2026/index.html" target="_blank">HDMS 2026</a> in Athens to present our work on operator placement (<a href="publications/Nova_Join__camera_ready____EDBT26.pdf" target="_blank">Nova</a>) and
-                        spreadsheet parsing (<a href="publications/SheetReader-Demo-EDBT2026.html" target="_blank">SheetReader</a>). Looking forward to all the interactions with the Greek DB community!
+                        spreadsheet parsing (<a href="publications/SheetReader-Demo-EDBT2026.html">SheetReader</a>). Looking forward to all the interactions with the Greek DB community!
                     </dd>
 
 
@@ -232,7 +232,7 @@
 
                     <dt>[03.2026]</dt>
                     <dd>
-                        Happy to have two contributions at <a href="https://edbticdt2026.github.io/" target="_blank">EDBT 2026</a> in Tampere, Finland: our research paper <a href="publications/Nova_Join__camera_ready____EDBT26.pdf" target="_blank">Nova</a> and our demo paper <a href="publications/SheetReader-Demo-EDBT2026.html" target="_blank">SheetReader</a>. In addition, I am serving as DEI Co-Chair and Co-Chair of the <a href="https://dolapworkshop.github.io/dolap-2026/" target="_blank">DOLAP Workshop</a>.
+                        Happy to have two contributions at <a href="https://edbticdt2026.github.io/" target="_blank">EDBT 2026</a> in Tampere, Finland: our research paper <a href="publications/Nova_Join__camera_ready____EDBT26.pdf" target="_blank">Nova</a> and our demo paper <a href="publications/SheetReader-Demo-EDBT2026.html">SheetReader</a>. In addition, I am serving as DEI Co-Chair and Co-Chair of the <a href="https://dolapworkshop.github.io/dolap-2026/" target="_blank">DOLAP Workshop</a>.
                     </dd>
 
                     <dt>[03.2026]</dt>
@@ -285,7 +285,7 @@
                     <dd>Excited to serve as Program Co-chair for <a href="https://acmsigmod.gr/hdms/2025/" target="_blank">HDMS 2025!</a> We warmly welcome all members of the Greek database community to submit their work and join us in the beautiful city of Ioannina.</dd>
 
                     <dt>[01.2025]</dt>
-                    <dd>Our paper <a href="https://dl.gi.de/bitstreams/b80f0e7b-ad51-46f6-b2c9-4ccfa9faaa99/download" target="_blank">"Enhancing In-Memory Spatial Indexing with Learned Search"</a> has been accepted at <a href="https://btw2025.gi.de/" target="_blank">BTW 2025.</a></dd>
+                    <dd>Our paper <a href="publications/Learned_Spatial_Indexes__BTW.pdf" target="_blank">"Enhancing In-Memory Spatial Indexing with Learned Search"</a> has been accepted at <a href="https://btw2025.gi.de/" target="_blank">BTW 2025.</a></dd>
 
                     <dt>[01.2025]</dt>
                     <dd>New reviewing activity: joined VLDB's 2026 PC.</dd>
@@ -342,7 +342,7 @@
                     <dd>New preprint available on Arxiv: <a href="https://arxiv.org/pdf/2307.01716" target="_blank">APRIL: Approximating Polygons as Raster Interval Lists.</a></dd>
 
                     <dt>[08.2023]</dt>
-                    <dd>Happy to become an <a href="https://www.ai-grid.org/en-gb/community" target="_blank">AI Grid Mentor.</a></dd>
+                    <dd>Happy to become an <a href="https://ai-grid.org/en/mentor/eleni-tzirita-zacharatou/" target="_blank">AI Grid Mentor.</a></dd>
 
                     <dt>[07.2023]</dt>
                     <dd>I am honoured to serve as a Diversity and Inclusion Co-chair for <a href="https://edbticdt2025.upc.edu/?contents=conference_officers.html" target="_blank">EDBT 2025.</a></dd>

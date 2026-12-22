@@ -40,7 +40,6 @@
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/jquery.mixitup.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/masonry.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/perfect-scrollbar-0.4.5.with-mousewheel.min.js.download"></script>
-        <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/jquery.nicescroll.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/magnific-popup.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/custom.js.download"></script>
         <!--/Javascript files-->
@@ -50,23 +49,23 @@
     <!-- Analytics -->
     <body>
         <div id="wrapper">
-            <a href="#sidebar" class="mobilemenu"><i class="fa fa-reorder"></i></a>
+            <button type="button" class="mobilemenu" aria-label="Navigation menu" aria-expanded="false" aria-controls="sidebar"><i class="fa fa-reorder" aria-hidden="true"></i></button>
             <div id="sidebar">
-                <div id="sidebar-wrapper" tabindex="0" style="overflow-y: hidden; outline: none;">
+                <div id="sidebar-wrapper">
                     <div id="sidebar-inner">
                         <!-- Profile/logo section-->
                         <div id="profile" class="clearfix">
                             <div class="portrate hidden-xs"></div>
                             <div class="title">
                                 <h2 style="font-size: 24px;">Eleni Tzirita Zacharatou</h2>
-                                <h3 style="color:#FFFFFF;">Associate Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank">  |  <i class="ai ai-cv" style="color:#FBFCFC"></i></a></h3>
+                                <h3 style="color:#FFFFFF;">Associate Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)">  |  <i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></h3>
                                 <h3 style="color:#FFFFFF;">Hasso Plattner Institute</h3>
                             </div>
                         </div>
                         <!-- /Profile/logo section-->
                         <!-- Main navigation, second style -->
                         <ul id="primary-menu" class="menu">
-                            <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." aria-current="page" title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
+                            <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
                             <br>
                             <!--
                             <li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://hpi.de/en/research/research-groups/spatial-analytics-and-large-scale-data-processing/" title=""><img src="./img/hpi_logo_srgb_b.png" alt="Research Group Logo" style="height:18px; width:auto; vertical-align:middle; margin-right:6px;"><span>RESEARCH GROUP</span></a></li>
@@ -82,29 +81,26 @@
                             <br>
                             <li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="teaching.html" title=""><i class="fa fa-mortar-board"></i><span>TEACHING</span></a></li>
                             <br>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="service.html" title=""><i class="fa fa-briefcase"></i><span>SERVICE</span></a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="service.html" aria-current="page" title=""><i class="fa fa-briefcase"></i><span>SERVICE</span></a></li>
                         </ul>
                         <!-- /Main navigation-->
                         <!-- Sidebar footer -->
                         <div id="sidebar-footer">
                             <div class="info-icons">
                                 <ul>
-                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
+                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                 </ul>
                             </div>
                             <div class="legal-links"><a href="impressum.html">Impressum</a> &middot; <a href="privacy.html">Privacy</a></div>
                         </div>
                         <!-- /Sidebar footer -->
                     </div>
-                </div>
-                <div id="ascrail2000" class="nicescroll-rails nicescroll-rails-vr" style="width: 6px; z-index: auto; cursor: default; position: absolute; top: 0px; left: 244px; height: 561px; touch-action: none; opacity: 0; display: block;">
-                    <div class="nicescroll-cursors" style="position: relative; top: 21px; float: right; width: 6px; height: 496px; background-color: rgb(170, 170, 170); border: none; background-clip: padding-box; border-radius: 0px; touch-action: none;"></div>
                 </div>
             </div>
             <div id="main" style="display: block;">
@@ -121,15 +117,15 @@
                                         <p style="color:#FBFCFC; font-size:14px; margin-bottom: 0px; text-align: left;">Hasso Plattner Institute</p>
                                         <p style="margin-bottom: 0px; text-align: left;"> <a style="background-color:#FBFCFC;" href="mailto:eleni.tziritazacharatou@hpi.de">eleni.tziritazacharatou@hpi.de</a> </p>
                                         <div class="info-icons-contact">
-                                            <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC;"></i></a></li>
-                                            <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="http://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank"><i class="fab fa-medium" style="color:#FBFCFC"></i></a></li>
-                                            <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank"><i class="ai ai-cv" style="color:#FBFCFC"></i></a></li>
+                                            <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC;" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="http://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank" aria-label="Medium"><i class="fab fa-medium" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                            <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)"><i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                             <!--
                                             <a href="https://hpi.de/en/research/research-groups/spatial-analytics-and-large-scale-data-processing/" target="_blank"><img src="./img/hpi_logo_srgb_b.png" alt="HPI Logo" style="height:20px;"></a>-->
                                         </div>
@@ -152,7 +148,7 @@
                                                 <div class="description">
                                                     <p><a href="https://acmsigmod.gr/" target="_blank">Hellenic ACM SIGMOD Chapter Treasurer</a> (2026–2028)</p>
                                                     <p><a href="https://www.sciencedirect.com/special-issue/335716/best-papers-of-dolap-2026" target="_blank">Executive Guest Editor (with Alejandro Maté), Information Systems Special Issue on the Best Papers of DOLAP 2026</a> (2026–2027)</p>
-                                                    <p><a href="https://www.ai-grid.org/en-gb/community" target="_blank">AI Grid Mentor</a></p>
+                                                    <p><a href="https://ai-grid.org/en/mentor/eleni-tzirita-zacharatou/" target="_blank">AI Grid Mentor</a></p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -162,7 +158,7 @@
                                                     <span class="degree">2028</span>
                                                 </div>
                                                 <div class="description">
-                                                    <p><a href="https://vldb.org/2028/officers.html" target="_blank">VLDB Associate Editor</a> (PVLDB Volume 21)</p>
+                                                    <p>VLDB Associate Editor (PVLDB Volume 21)</p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -172,7 +168,7 @@
                                                     <span class="degree">2027</span>
                                                 </div>
                                                 <div class="description">
-                                                    <p><a href="https://icde2027.github.io/" target="_blank">ICDE Research Track Senior PC Member</a></p>
+                                                    <p><a href="https://icde2027.github.io/pc-chairs.html" target="_blank">ICDE Research Track Senior PC Member</a></p>
                                                     <p><a href="https://2027.sigmod.org/org_sigmod_pc.shtml" target="_blank">SIGMOD Research Track PC Member</a></p>
                                                     <p><a href="https://dolapworkshop.github.io/dolap-2027/organization" target="_blank">DOLAP Workshop PC Co-chair</a></p>
                                                     <p><a href="https://btw2027.gi.de/officers" target="_blank">BTW Research Track PC Member</a></p>
@@ -218,7 +214,7 @@
                                                     <p><a href="https://2024.sigmod.org/org_sigmod_pc.shtml" target="_blank">SIGMOD Research Track PC Member</a></p>
                                                     <p><a href="https://icde2024.github.io/CFP_demos.html" target="_blank">ICDE Demo Track PC Member</a></p>
                                                     <p><a href="https://d3aconference.dk/data-management-aspects-of-analytics/" target="_blank">Data Management Aspects of Analytics Workshop Co-organizer</a> at the Danish Digitalization, Data Science and AI (D3A) 2.0 Conference</p>
-                                                    <p><a href="https://cs-lectures.itu.dk/" target="_blank">CS Lectures Series Organizer at ITU</a></p>
+                                                    <p>CS Lectures Series Organizer at ITU</p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -235,7 +231,7 @@
                                                     <p><a href="https://pldi23.sigplan.org/committee/dragsters-2023-papers-program-committee" target="_blank">DRAGSTERS 2023 (co-located with PLDI) PC Member</a></p>
                                                     <p><a href="https://sites.google.com/view/btw-2023-tud/calls/demo-program" target="_blank">BTW Demo Track PC Member</a></p>
                                                     <p><a href="http://edbticdt2023.cs.uoi.gr/?contents=detailed_program.html" target="_blank">EDBT Research Session Chair</a></p>
-                                                    <p><a href="https://cs-lectures.itu.dk/" target="_blank">CS Lectures Series Organizer at ITU</a></p>
+                                                    <p>CS Lectures Series Organizer at ITU</p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -252,7 +248,7 @@
                                                     <p><a href="https://2022.sigmod.org/org_sigmod_pc.shtml" target="_blank">SIGMOD Research Track PC Member</a></p>
                                                     <p>Big Data Research Journal Reviewer</p>
                                                     <p>CIDR External Reviewer</p>
-                                                    <p><a href="https://cs-lectures.itu.dk/" target="_blank">CS Lectures Series Organizer at ITU</a></p>
+                                                    <p>CS Lectures Series Organizer at ITU</p>
                                                 </div>
                                             </li>
                                         </ul>
@@ -262,7 +258,7 @@
                                                     <span class="degree">2021</span>
                                                 </div>
                                                 <div class="description">
-                                                    <p><a href="https://www.aimlsystems.org/2021/committeePro" target="_blank">AIMLSystems Research Track PC Member</a></p>
+                                                    <p><a href="https://www.aimlsystems.org/2021/" target="_blank">AIMLSystems Research Track PC Member</a></p>
                                                     <p><a href="https://2021.sigmod.org/org_sigmod_industry_pc.shtml" target="_blank">SIGMOD Industrial Track PC Member</a></p>
                                                     <p>The VLDB Journal Reviewer</p>
                                                     <p>Knowledge and Information Systems (KAIS) Journal Reviewer</p>

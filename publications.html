@@ -44,7 +44,6 @@
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/jquery.mixitup.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/masonry.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/perfect-scrollbar-0.4.5.with-mousewheel.min.js.download"></script>
-        <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/jquery.nicescroll.min.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/magnific-popup.js.download"></script>
         <script type="text/javascript" src="./Tzirita Zacharatou homepage_files/custom.js.download"></script>
         <!--/Javascript files-->
@@ -55,16 +54,16 @@
     <body>
         <div id="wrapper">
 
-            <a href="#sidebar" class="mobilemenu"><i class="fa fa-reorder"></i></a>
+            <button type="button" class="mobilemenu" aria-label="Navigation menu" aria-expanded="false" aria-controls="sidebar"><i class="fa fa-reorder" aria-hidden="true"></i></button>
             <div id="sidebar">
-                <div id="sidebar-wrapper" tabindex="0" style="overflow-y: hidden; outline: none;">
+                <div id="sidebar-wrapper">
                     <div id="sidebar-inner">
                         <!-- Profile/logo section-->
                         <div id="profile" class="clearfix">
                             <div class="portrate hidden-xs"></div>
                             <div class="title">
                                 <h2 style="font-size: 24px;">Eleni Tzirita Zacharatou</h2>
-                                <h3 style="color:#FFFFFF;">Associate Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank">  |  <i class="ai ai-cv" style="color:#FBFCFC"></i></a></h3>
+                                <h3 style="color:#FFFFFF;">Associate Professor<a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)">  |  <i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></h3>
                                 <h3 style="color:#FFFFFF;">Hasso Plattner Institute</h3>
                             </div>
                         </div>
@@ -72,12 +71,12 @@
 
                         <!-- Main navigation -->
                         <ul id="primary-menu" class="menu">
-                            <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." aria-current="page" title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
+                            <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home"><a href="." title=""><i class="fa fa-home"></i><span>ABOUT</span></a></li>
                             <br>
                             <!--
                             <li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://hpi.de/en/research/research-groups/spatial-analytics-and-large-scale-data-processing/" title=""><img src="./img/hpi_logo_srgb_b.png" alt="Research Group Logo" style="height:18px; width:auto; vertical-align:middle; margin-right:6px;"><span>RESEARCH GROUP</span></a></li>
                             <br>-->
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="publications.html" title=""><i class="fa fa-book"></i><span>PUBLICATIONS</span></a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item current_page_item"><a href="publications.html" aria-current="page" title=""><i class="fa fa-book"></i><span>PUBLICATIONS</span></a></li>
                             <br>
                             <li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="awards.html" title=""><i class="fa fa-award"></i><span>HONORS AND AWARDS</span></a></li>
                             <br>
@@ -93,13 +92,13 @@
                         <div id="sidebar-footer">
                             <div class="info-icons">
                                 <ul>
-                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
+                                    <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                 </ul>
                             </div>
                             <div class="legal-links"><a href="impressum.html">Impressum</a> &middot; <a href="privacy.html">Privacy</a></div>
@@ -125,15 +124,15 @@
                                         <p style="margin-bottom: 0px; text-align: left;"><a style="background-color:#FBFCFC;" href="mailto:eleni.tziritazacharatou@hpi.de">eleni.tziritazacharatou@hpi.de</a></p>
                                         <div class="info-icons-contact">
                                             <ul>
-                                                <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank"><i class="ai ai-dblp" style="color:#FBFCFC;"></i></a></li>
-                                                <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank"><i class="ai ai-google-scholar" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank"><i class="fab fa-linkedin" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank"><i class="ai ai-orcid" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank"><i class="ai ai-researchgate" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank"><i class="fab fa-youtube" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank"><i class="fab fa-medium" style="color:#FBFCFC"></i></a></li>
-                                                <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank"><i class="ai ai-cv" style="color:#FBFCFC"></i></a></li>
+                                                <li><a href="https://dblp.org/pers/hd/z/Zacharatou:Eleni_Tzirita" target="_blank" aria-label="DBLP"><i class="ai ai-dblp" style="color:#FBFCFC;" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://scholar.google.com/citations?user=NOwiCrQAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://www.linkedin.com/in/eleni-tzirita-zacharatou" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://orcid.org/0000-0001-8873-5455" target="_blank" aria-label="ORCID"><i class="ai ai-orcid" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://www.researchgate.net/profile/Eleni_Tzirita_Zacharatou" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://www.youtube.com/channel/UCFS5IanKdOX7KUyRv4aA2PQ/featured" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://bsky.app/profile/elenitz.bsky.social" target="_blank" aria-label="Bluesky"><i class="fa-brands fa-bluesky" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="https://medium.com/@eleni.tzirita.zacharatou" target="_blank" aria-label="Medium"><i class="fab fa-medium" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
+                                                <li><a href="docs/TziritaZacharatou_CV.pdf" target="_blank" aria-label="CV (PDF)"><i class="ai ai-cv" style="color:#FBFCFC" aria-hidden="true"></i></a></li>
                                             </ul>
                                             <!-- <a href="https://hpi.de/en/research/research-groups/spatial-analytics-and-large-scale-data-processing/" target="_blank"><img src="./img/hpi_logo_srgb_b.png" alt="HPI Logo" style="height:20px;"></a> -->
                                         </div>
@@ -158,9 +157,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="Pierce-SIGSPATIAL2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/AntonHackl/Pierce" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -189,9 +188,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="WayangSpatial-Demo-SIGSPATIAL2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/apache/wayang/tree/main/wayang-plugins/wayang-spatial" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -221,9 +220,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="SpatialBenchmarks-Vision-SIGSPATIAL2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="publications/2026_vision_sigspatial_spatial_benchmarks.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -246,9 +245,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="ZonalStats-DBTest2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/polydbms/RaVeN" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -271,9 +270,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="Nova-EDBT2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/xchatzil/NOVA" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -300,9 +299,9 @@
                                                 <div class="item mix cpaper" data-year="2026" id="SheetReader-Demo-EDBT2026">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/polydbms/sheetreader-core" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -343,9 +342,9 @@
                                                 <div class="item mix cpaper" data-year="2025" id="APRIL">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://link.springer.com/article/10.1007/s00778-024-00887-4" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
@@ -371,9 +370,9 @@
                                                 <div class="item mix cpaper" data-year="2025" id="GPU_SGD_Operator_Placement">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="publications/NEMO_SGD_ADMS_2025__camera_ready.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -399,9 +398,9 @@
                                                 <div class="item mix cpaper" data-year="2025" id="BiDS2025">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC143704" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
@@ -421,11 +420,14 @@
                                                 <div class="item mix cpaper" data-year="2025" id="Learned_Spatial_Indexes">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
-                                                            <a href="https://dl.gi.de/items/899c9546-0532-4032-8d39-1d924f63fac4" class="tooltips" title="PDF" target="_blank">
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
+                                                            <a href="publications/Learned_Spatial_Indexes__BTW.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
+                                                            </a>
+                                                            <a href="https://dl.gi.de/items/899c9546-0532-4032-8d39-1d924f63fac4" class="tooltips" title="External link" target="_blank">
+                                                                <i class="fas fa-external-link-alt"></i>
                                                             </a>
                                                         </div>
                                                         <h4 class="pubtitle">Enhancing In-Memory Spatial Indexing with Learned Search</h4>
@@ -462,9 +464,9 @@
                                                 <div class="item mix cpaper" data-year="2024" id="Nemo">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.vldb.org/pvldb/vol17/p1501-chatziliadis.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -487,9 +489,9 @@
                                                 <div class="item mix cpaper" data-year="2024" id="RAVEN-demo">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://dl.acm.org/doi/10.1145/3626246.3654730" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
@@ -521,9 +523,9 @@
                                                 <div class="item mix cpaper" data-year="2024" id="Loading-Analysis-DBTest">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://dl.acm.org/doi/10.1145/3662165.3662761" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
@@ -557,9 +559,9 @@
                                                 <div class="item mix cpaper" data-year="2023" id="ICDE-Panel-Summary">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="http://sites.computer.org/debull/A23dec/p4.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -579,9 +581,9 @@
                                                 <div class="item mix cpaper" data-year="2023" id="SheetReader">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/fhenz/SheetReader-r" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -607,9 +609,9 @@
                                                 <div class="item mix cpaper" data-year="2023" id="Optimistic-sketching">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://youtu.be/g-1QkNnLvHM?si=ch81Cpkb-zwFujMY" class="tooltips" title="Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -635,9 +637,9 @@
                                                 <div class="item mix cpaper" data-year="2023" id="BTW2023">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="publications/BTW_WS_23_Load_Prediction.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -662,9 +664,9 @@
                                                 <div class="item mix cpaper" data-year="2022" id="SST-GCN">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://youtu.be/nQlH2dlHI64" class="tooltips" title="Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -687,9 +689,9 @@
                                                 <div class="item mix demo" data-year="2022" id="EarthQube-demo">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.youtube.com/watch?v=eMEuXHfDFEI" class="tooltips" title="Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -712,9 +714,9 @@
                                                 <div class="item mix cpaper" data-year="2022" id="SSDBM2022">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/ssdbm22-slides-by-marcellus.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
@@ -737,9 +739,9 @@
                                                 <div class="item mix cpaper" data-year="2022" id="DOLAP2022">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://github.com/fhenz/SheetReader-r" class="tooltips" title="Code" target="_blank">
                                                                 <i class="fab fa-github"></i>
                                                             </a>
@@ -767,13 +769,13 @@
                                                 <div class="item mix cpaper" data-year="2021" id="VLIoT2021">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/Monitoring_VLIoT.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
-                                                            <a href="https://www.researchgate.net/profile/Eleni-Tzirita-Zacharatou-2/publication/352035834_Monitoring_of_Stream_Processing_Engines_Beyond_the_Cloud_an_Overview/links/60c7ca1692851c8e6395c122/Monitoring-of-Stream-Processing-Engines-Beyond-the-Cloud-an-Overview.pdf" class="tooltips" title="PDF" target="_blank">
+                                                            <a href="https://nebula.stream/paper/chatziliadis_vliot2021.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
                                                         </div>
@@ -792,9 +794,9 @@
                                                 <div class="item mix cpaper" data-year="2021" id="BiDS2021">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.youtube.com/watch?v=twoWPA2skSo" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -817,16 +819,16 @@
                                                 <div class="item mix cpaper" data-year="2021" id="BTW2021">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.youtube.com/watch?v=c2CeGG9g23w" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
                                                             <a href="slides/NES-MSS-BTW.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
-                                                            <a href="https://dl.gi.de/bitstream/handle/20.500.12116/35797/A3-4.pdf" class="tooltips" title="PDF" target="_blank">
+                                                            <a href="publications/TziritaZacharatou_BTW2021_Paper_Preprint.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
                                                         </div>
@@ -845,9 +847,9 @@
                                                 <div class="item mix cpaper" data-year="2021" id="EDBT2021">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://openproceedings.org/2021/conf/edbt/presentation/v78.mp4" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -873,9 +875,9 @@
                                                 <div class="item mix cpaper" data-year="2021" id="CIDR2021">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.youtube.com/watch?v=P-iC3r57qLc" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -909,9 +911,9 @@
                                                 <div class="item mix cpaper" data-year="2020" id="VLIoT2020">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://www.youtube.com/watch?v=2zBeaD3Vh9s" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -934,9 +936,9 @@
                                                 <div class="item mix cpaper" data-year="2020" id="ACT2020">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://openproceedings.org/2020/conf/edbt/videos/session8/4_KipfLangPandeyPersaAnneserZacharatouDoraiswamyBonczNeumannKemper.mp4" class="tooltips" title="Conference Video" target="_blank">
                                                                 <i class="fa fa-film"></i>
                                                             </a>
@@ -967,9 +969,9 @@
                                                 <div class="item mix cpaper" data-year="2019" id="STITCH">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/STITCH_SIGSPATIAL.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
@@ -995,9 +997,9 @@
                                                 <div class="item mix thesis" data-year="2019" id="PhDThesis">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="https://infoscience.epfl.ch/record/268523" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
@@ -1031,9 +1033,9 @@
                                                 <div class="item mix cpaper" data-year="2018" id="CBB">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/CBB_ICDE_Poster.pdf" class="tooltips" title="Poster" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
@@ -1062,9 +1064,9 @@
                                                 <div class="item mix demo" data-year="2018" id="RasterDemo">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/RasterJoinDemo_PosterHandout.pdf" class="tooltips" title="Poster" target="_blank">
                                                                 <i class="fa fa-file-image-o"></i>
                                                             </a>
@@ -1096,9 +1098,9 @@
                                                 <div class="item mix jpaper" data-year="2017" id="RasterJoin">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/RasterJoin_VLDB.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
@@ -1132,9 +1134,9 @@
                                                 <div class="item mix wpaper" data-year="2016" id="SpaceOdyssey">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="publications/p12-pavlovic.pdf" class="tooltips" title="PDF" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
@@ -1162,9 +1164,9 @@
                                                 <div class="item mix cpaper" data-year="2015" id="RUBIK">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
                                                             <a href="slides/RUBIK_SSDBM.pdf" class="tooltips" title="Slides" target="_blank">
                                                                 <i class="fa fa-file-powerpoint-o"></i>
                                                             </a>
@@ -1195,13 +1197,13 @@
                                                 <div class="item mix thesis" data-year="2013" id="MasterThesis">
                                                     <div class="pubmain">
                                                         <div class="pubassets">
-                                                            <a href="#" class="pubcollapse tooltips" title="Abstract">
-                                                                <i class="fa fa-expand"></i>
-                                                            </a>
-                                                            <a href="http://artemis.cslab.ece.ntua.gr:8080/jspui/handle/123456789/16657?mode=full" class="tooltips" title="External link" target="_blank">
+                                                            <button type="button" class="pubcollapse" aria-expanded="false">
+                                                                <i class="fa fa-expand" aria-hidden="true"></i> Abstract
+                                                            </button>
+                                                            <a href="https://dspace.lib.ntua.gr/xmlui/handle/123456789/8476" class="tooltips" title="External link" target="_blank">
                                                                 <i class="fas fa-external-link-alt"></i>
                                                             </a>
-                                                            <a href="http://artemis.cslab.ece.ntua.gr:8080/jspui/bitstream/123456789/16657/1/DT2013-0143.pdf" class="tooltips" title="Download Thesis" target="_blank">
+                                                            <a href="https://dspace.lib.ntua.gr/xmlui/bitstream/handle/123456789/8476/tzirita-zacharatoue_transcription.pdf?isAllowed=y&amp;sequence=3" class="tooltips" title="Download Thesis" target="_blank">
                                                                 <i class="fa fa-file-pdf-o"></i>
                                                             </a>
                                                         </div>

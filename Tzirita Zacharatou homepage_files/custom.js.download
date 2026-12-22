@@ -38,21 +38,14 @@ $(document).ready(function(){
 		settings : {
 			$side : $("#sidebar"),
 			$main : $("#main"),
-			$trigger : $("a.mobilemenu"),
-			$totaltrigger : $(".social-icons, #main-nav, #main"),
-			$sideFooter:$('#sidebar-footer'),
-			$sideContent:$('#main-nav'),
-			$sidebarWrapper:$('#sidebar-wrapper'),
+			$trigger : $(".mobilemenu"),
+			$totaltrigger : $(".social-icons, #main"),
 			windowWidth:$(window).width()
 			
 		},
 
 		init : function(){
 			sideS = this.settings;
-			sideS.contentPadding=parseInt(sideS.$sideContent.css('padding-bottom'));
-			this.customScrollFlag=false;
-			this.setScrollBar();
-			this.setContentPadding();
 			this.bindUiActions();
 			this.setMobileSide();
 		},
@@ -90,8 +83,6 @@ $(document).ready(function(){
 
 			$(window).on('resized',function(){
 				sideS.windowWidth=$(window).width();
-				self.setContentPadding();
-				self.setScrollBar();
 				if ( sideS.windowWidth > 991 ){
 					self.reset();
 				}else{
@@ -111,6 +102,7 @@ $(document).ready(function(){
 			}});
 			SidebarAnimIn.to(sideS.$main,0.5,{left:sWidth,right:-sWidth,ease:Power2.easeIn},"-=0.2");
 			sideS.$main.addClass('sideIn');
+			sideS.$trigger.attr('aria-expanded','true');
 		},
 
 		sideOut : function(){
@@ -123,6 +115,7 @@ $(document).ready(function(){
 				//.to(sideS.$side,0.2,{left:-250})
 				.to(sideS.$main,0.5,{left:0,right:0,ease:Power2.easeIn},"-=0.2");
 			sideS.$main.removeClass('sideIn');
+			sideS.$trigger.attr('aria-expanded','false');
 		},
 
 		reset : function(){
@@ -135,6 +128,7 @@ $(document).ready(function(){
 			sideS.$main.css({left:0, right:0});
 			sideS.$side.css({left:0});	
 			sideS.$main.removeClass('sideIn');
+			sideS.$trigger.attr('aria-expanded','false');
 		},
 		setMobileSide:function(){
 			var self=this;
@@ -148,38 +142,6 @@ $(document).ready(function(){
 				sideS.$main.css('display','block');
 			}
 			
-		},
-		setContentPadding:function(){
-			var self=this;
-			var footerHeight=sideS.$sideFooter.outerHeight();
-			sideS.$sideContent.css({paddingBottom:sideS.contentPadding+footerHeight});
-			
-		},
-		setScrollBar:function(){
-			var self=this;
-
-			if ((sideS.windowWidth>1024 || !isTouchSupported()) && !self.customScrollFlag){//Considiton that we want custom scrollbar
-				self.setCustomScroll();
-			}else if(sideS.windowWidth<=1024 && isTouchSupported() && self.customScrollFlag){ // Condition that we don't want custom scrollbar
-				self.destroyCustomScroll();
-			}
-			
-		},
-		setCustomScroll:function(){
-
-			this.customScrollFlag=true;
-			sideS.$sidebarWrapper.niceScroll({
-				horizrailenabled:false,
-				cursorwidth: '6px',
-			    cursorborder: 'none',
-			    cursorborderradius:'0px',
-			    cursorcolor:"#aaa"
-			});
-		
-		},destroyCustomScroll:function(){
-			sideS.$sidebarWrapper.niceScroll('destroy');
-			this.customScrollFlag=false;
-
 		}
 
 	}
@@ -317,15 +279,13 @@ $(document).ready(function(){
 		onMixEnd: function(){
 			$(".tooltips").tooltip();
 		}
-	}).on('click','a.pubcollapse',function(){
-		var $this = $(this), 
-			$item = $this.closest(".item");
-		
-		$item.find('div.pubdetails').slideToggle(function(){
-			$this.children("i").toggleClass('icon-collapse-alt icon-expand-alt');
-		},function(){
-			$this.children("i").toggleClass('icon-expand-alt icon-collapse-alt');
-		});
+	}).on('click','button.pubcollapse',function(){
+		var $this = $(this),
+			open = $this.attr('aria-expanded') !== 'true';
+
+		$this.attr('aria-expanded', open)
+			.children("i").toggleClass('fa-expand', !open).toggleClass('fa-compress', open);
+		$this.closest(".item").find('div.pubdetails').stop(true, true)[open ? 'slideDown' : 'slideUp']();
 	});
 
 	$( '#cd-dropdown' ).dropdownit( {
@@ -364,19 +324,6 @@ $(document).ready(function(){
 		removalDelay: 400,
 		mainClass: 'my-mfp-slide-bottom'
 	});
-
-	/* Detect touch devices*/
-	function isTouchSupported(){
-        //check if device supports touch
-        var msTouchEnabled = window.navigator.msMaxTouchPoints;
-        var generalTouchEnabled = "ontouchstart" in document.createElement("div");
-     
-        if (msTouchEnabled || generalTouchEnabled) {
-            return true;
-        }
-        return false;
-
-  	}
 
 });
 

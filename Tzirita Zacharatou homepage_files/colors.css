@@ -40,7 +40,7 @@ ul.timeline li .data {
 .pitems .pubmain .pubassets {
 	border-top-color:#287D91; 
 }
-.pitems .pubmain .pubassets a:hover,.pitems .pubmain .pubassets a:focus,.pitems .pubmain .pubassets a.pubcollapse {
+.pitems .pubmain .pubassets a:hover,.pitems .pubmain .pubassets a:focus,.pitems .pubmain .pubassets .pubcollapse {
 	background: #287D91;
 }
 .contact-office .icon-huge, .contact-lab .icon-huge {
