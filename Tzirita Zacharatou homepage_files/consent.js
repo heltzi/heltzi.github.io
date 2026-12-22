@@ -5,7 +5,8 @@
  * youtube-nocookie.com) only when the visitor clicks to play, so that no data
  * goes to Google before that.
  *
- * This site currently uses no analytics and sets no cookies.
+ * This site sets no cookies. Visitor statistics (GoatCounter) are loaded
+ * separately at the end of each page.
  */
 (function () {
   'use strict';
