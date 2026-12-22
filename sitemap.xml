@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Add a line here for every new page, for example a new paper page in publications/ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://heltzi.github.io/</loc></url>
+  <url><loc>https://heltzi.github.io/publications.html</loc></url>
+  <url><loc>https://heltzi.github.io/news.html</loc></url>
+  <url><loc>https://heltzi.github.io/awards.html</loc></url>
+  <url><loc>https://heltzi.github.io/students.html</loc></url>
+  <url><loc>https://heltzi.github.io/teaching.html</loc></url>
+  <url><loc>https://heltzi.github.io/service.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/</loc></url>
+  <url><loc>https://heltzi.github.io/publications/AgoraEO-BiDS2021.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/AgoraEO-VLDB2022.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/APRIL-VLDBJ2025.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/BiDS2025-AgentRaven.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/BTW2021-IoMT.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/BTW2023-WorkloadPrediction.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/BTW2025-LearnedSpatial.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/CIDR2021-DistanceBounded.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/DOLAP-EDBT2022.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/GeoBlocks-EDBT2021.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/GeoLoading-DBTest2024.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/GPU-SGD-ADMS2025.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/GPUJoinGIS2025.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/ICDE-Panel-Summary2023.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/Nemo-VLDB2024.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/Nova-EDBT2026.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/OptimisticSketching-VLDB2023.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/Pierce-SIGSPATIAL2026.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/Raven-Demo-SIGMOD2024.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/Reminiscences-SIGMODRecord2025.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/SheetReader-Demo-EDBT2026.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/SheetReader-IS2023.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/SpatialBenchmarks-Vision-SIGSPATIAL2026.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/SST-GCN-SIGSPATIAL2022.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/TEB-SSDBM2022.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/VLIoT-VLDB2021.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/WayangSpatial-Demo-SIGSPATIAL2026.html</loc></url>
+  <url><loc>https://heltzi.github.io/publications/ZonalStats-DBTest2026.html</loc></url>
+</urlset>
